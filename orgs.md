@@ -137,7 +137,6 @@ The lists are in alphabetical order with the organizations full name (not using 
 - [Marco Polo - AI Talent Tracker (Project)](https://macropolo.org/digital-projects/the-global-ai-talent-tracker/)
 - [Estimating AI Safety Employees](https://www.lesswrong.com/posts/mC3oeq62DWeqxiNBx/estimating-the-current-and-future-number-of-ai-safety)
 - [Victoria Krakovna Misc. resources](https://vkrakovna.wordpress.com/ai-safety-resources/#communities)
-- [Gdoc with various resources](https://docs.google.com/document/d/1z0QoDEu6WmubZSqh7ejgGtBjTR0i0SfLwyNgdcD9kBc/edit#heading=h.b7aa6ksd98wr)
-- Non-public Google Sheet of AI Safety Researchers (message me if you'd like the link as the author asked for it to not be widely shared yet)
+- [Airtable with various resources](https://airtable.com/appWAkbSGU6x8Oevt/shraOj3kb8ESTOOmh/tblCiItlYmFQqOKat)
 - [AI Safety - Introductory Resource](https://aisafety.info/)
 - [Proposal of Alignment Solutions](https://aialignmentproposals.substack.com/archive)
