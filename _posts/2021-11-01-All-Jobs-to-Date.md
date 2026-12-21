@@ -16,7 +16,7 @@ It made me reflect on the many I've had in my first 30 years.
 | High School            | Greeter              | 10                    | Role    |
 | High School            | Fast Food Cashier    | 25                    | Role    |
 | High School            | House Renovations    | 5                     | Project |
-| High School            | Buser/Host           | 25                    | Role    |
+| High School            | Busser/Host          | 25                    | Role    |
 | During Undergraduate   | Host                 | 35                    | Role    |
 | During Undergraduate   | Teller               | 35                    | Role    |
 | During Undergraduate   | Customer Service     | 35                    | Role    |
@@ -44,7 +44,7 @@ The most difficult point was during my undergraduate years, where I reduced my e
 ---
 
 # Hard Lessons Learned from being Low Skill Labor
-_These lessons are meant to be for my younger self and not widely applicable. They are written mainly for my younger brothers but generalize decently well for those also coming American poverty._ 
+_These lessons are meant to be for my younger self and not widely applicable. They are written mainly for my younger brothers but generalize decently well for those also coming from American poverty._ 
 - Be respectful but detached. For low skill positions, they will exploit you since you're so easily replaceable. Never share personal details and don't expect friendships to form here.
 - Coming from a working class background, the belief that "working hard" will eventually pay off is **very bad advice** until Post Undergraduate. I think "working smarter" is strictly better than "working harder" as the former can be sustained (caveats apply that I won't go into detail here).
 - For minimum wage jobs, the goal should be working toward the minimum level of effort required. That seems fair. This does not mean slack off but more about respecting your own boundaries and avoiding injury. At 30, I have back and knee problems likely caused by 8 years of manual work.   

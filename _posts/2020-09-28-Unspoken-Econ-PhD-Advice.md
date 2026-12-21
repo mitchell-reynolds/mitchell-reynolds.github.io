@@ -24,7 +24,7 @@ The next reasonable question would be: _Which_ list of top 25 programs should yo
 
 Top programs will usually require you to have a customized letter of recommendation. Make sure to clearly communicate this when you ask for your letters from your professors (hopefully top ranking Mathematicians and Economists) and employers.
 
-Lastly on the Top Programs, an interesting, often overlooked approach is to seek a parallel program. One example is the the Agriculture Economics Program from Berkeley. This program is more specialized, but you still walk away with a PhD in Economics from Berkeley. Additionally, there is a chance you get into the Specialized Program then drop the specialty and default to the general Economics program.
+Lastly on the Top Programs, an interesting, often overlooked approach is to seek a parallel program. One example is the Agriculture Economics Program from Berkeley. This program is more specialized, but you still walk away with a PhD in Economics from Berkeley. Additionally, there is a chance you get into the Specialized Program then drop the specialty and default to the general Economics program.
 
 # Think outside the professor 👩‍🏫
 Contrary to advice you might have read elsewhere, aim to evaluate the overall program and not a specific researcher — unless you’re very clear on your research agenda. Yet, you’re likely to change your mind about what you’re looking for in a mentor over the course of your PhD ([typically 5–7 years](https://80000hours.org/career-reviews/economics-phd/#:~:text=In%20this%20profile%20we%20focus,usually%20takes%205%2D7%20years.&text=In%20the%20first%20two%20years,to%20teach%20during%20your%20PhD.)).
@@ -32,18 +32,18 @@ Contrary to advice you might have read elsewhere, aim to evaluate the overall pr
 When you are at your desired institution, pay attention to the up and coming professors. They’ll be able to invest more time and resourcing into mentoring you. Whereas if you work with a top researcher, you’ll likely be lower down in their list of priorities. If you’re lucky, hopefully you can get a mentor who is world renowned and provides the guidance you’re looking for.
 
 # For those already in academia 👨‍🏫
-One piece of interesting game theoretic advice was: Do not to mention if you’re even _considering_ entering the private sector after graduating. Your professors, mentors, and current peers will eventually want to co-author with you. If you’re going to the private sector, your academic peers won’t give you as much time as they may perceive less of a long term benefit to your potential partnership.
+One piece of interesting game theoretic advice was: Do not mention if you’re even _considering_ entering the private sector after graduating. Your professors, mentors, and current peers will eventually want to co-author with you. If you’re going to the private sector, your academic peers won’t give you as much time as they may perceive less of a long term benefit to your potential partnership.
 
 It might be helpful to note, it is often frowned upon within academia to walk away with a Masters in Economics. You’ll notice most notable institutions do not offer this option (Berkeley, Stanford etc.). The core emphasis of a PhD program is on novel research.
 
-If you intend to stay in academia for economics, I vaguely recall an old [EconTalk](https://www.econtalk.org/) episode (over 4 years ago and can’t remember the exact episode) where Russ Roberts and the speaker mention the importance of the American Economics Association conference. Essentially, this conference will disproportionately determine where you get hired.
+If you intend to stay in academia for economics, I vaguely recall an old [EconTalk](https://www.econtalk.org/) episode (over 4 years ago and can’t remember the exact episode) where Russ Roberts and the speaker mention the importance of the American Economic Association conference. Essentially, this conference will disproportionately determine where you get hired.
 
 # Rapid Fire Advice ✍️
 1. Seek out the Top 25 PhD Programs or bust
 2. Seek alternative, parallel paths (_eg Agriculture Economics at Berkeley_)
 3. Brush up on your Upper Level Maths (_Linear Algebra; Real Analysis or Group Theory_)
 4. Aim for GRE Quant Score perfection
-5. Keep any aspirations related the private sector to yourself while pursuing your PhD (_or Masters in Economics, if offered by your institution_)
+5. Keep any aspirations related to the private sector to yourself while pursuing your PhD (_or Masters in Economics, if offered by your institution_)
 
 ---
 
