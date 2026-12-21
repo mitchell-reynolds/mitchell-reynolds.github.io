@@ -23,7 +23,7 @@ categories:
 - [Researcher perceptions of Current and Future AI by Vael Gates (2022)](https://youtu.be/yl2nlejBcg0?t=105)
 
 ## Week 3: Challenges in achieving AI safety (80 minutes)
-- [Emergent Deception and Emergent Optimisation by Jacob Steinhardt (2023)](https://bounded-regret.ghost.io/emergent-deception-optimization/)
+- [Emergent Deception and Emergent Optimization by Jacob Steinhardt (2023)](https://bounded-regret.ghost.io/emergent-deception-optimization/)
 - [AI Safety Seems Hard to Measure by Holden Karnofsky (2022)](https://www.cold-takes.com/ai-safety-seems-hard-to-measure/)
 - [Compilation: Why Might Misaligned, Advanced AI Cause Catastrophe? by BlueDot Impact (2023)](https://agisf.org/governance-blog/why-might-misaligned-advanced-ai-cause-catastrophe-compilation)
 - [Nobody’s on the ball on AGI alignment  by Leopold Aschenbrenner (2023)](https://www.forourposterity.com/nobodys-on-the-ball-on-agi-alignment/)
@@ -60,7 +60,7 @@ categories:
 ## Week 8: Career Advice (75 minutes)
 - [Career Resources on AI Strategy Research by BlueDot Impact (2022)](https://agisf.org/governance-blog/ai-strategy-careers)
 - [Career Resources on U.S. AI Policy by BlueDot Impact (2022)](https://aisafetyfundamentals.com/us-ai-policy-careers/)
-- [China-related AI safety and governance paths  by 80000 Hours (2022)](https://80000hours.org/career-reviews/china-related-ai-safety-and-governance-paths/)
+- [China-related AI safety and governance paths  by 80,000 Hours (2022)](https://80000hours.org/career-reviews/china-related-ai-safety-and-governance-paths/)
 - [Career Resources on European AI Policy by BlueDot Impact (2022)](https://aisafetyfundamentals.com/european-ai-policy-careers)
 - [AI Governance Needs Technical Work by AI Safety Fundamentals (2022)](https://agisf.org/governance-blog/ai-governance-needs-technical-work)
 - [Some talent needs in AI governance by Sam Clarke (2023)](https://aisafetyfundamentals.com/some-talent-needs-in-ai-governance)

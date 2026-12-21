@@ -47,7 +47,7 @@ Trends of the biotech, the software and the finance industry. The finance sector
 Software had a slip in funding after 2009 while the finance sector increased significantly after 2010. Biotech during this entire period shows to have tripled. One great advantage for using an LSTM for all these different sectors is that differencing won’t be necessary as a neural network can learn the underlying dependent nature of the data.
 
 # Results
-For the overall market view, my best ARMA model had an R-squared statistic of 0.452. The R-squared statistic ranges from 0 to 1 and represents how much variance of the data is captured by your model. The ARMA model does a descent job but doesn’t seem to fully account for large spikes in either direction. It does seem to capture that there will be jump of some sort but stays conservative in its prediction.
+For the overall market view, my best ARMA model had an R-squared statistic of 0.452. The R-squared statistic ranges from 0 to 1 and represents how much variance of the data is captured by your model. The ARMA model does a decent job but doesn’t seem to fully account for large spikes in either direction. It does seem to capture that there will be a jump of some sort but stays conservative in its prediction.
 For the individual sectors view, my LSTM model had an R-squared value of 0.604 on the training data and 0.382 on the testing data. The training set consists of 2005 to 2012, and the testing set is all of 2013. The blue line in both graphs is the testing sets’ R-squared statistic and loss function value respectively. A loss function should be minimized as this is the measurement of deviations between the predicted and actual values. The R-squared (r2) graph shows how the LSTM model learns very quickly then levels off at around 400 epochs with minor improvement. The “loss” graph shows how the training and test sets converge.
 
 For both graphs, the x-axis is the number of epochs.
@@ -60,4 +60,4 @@ On the other hand, public relations, nonprofit, legal, local, and government sec
 
 # Conclusion
 The market maintained growth past 2012 with a steady inflow of funding. The biotech sector was emerging during this time as the most promising while social services lack representation for innovation.
-Next, I intend to narrow my focus further to individual companies and their investors to better understand entrepreneurship and measure if certain investors have a significant affect on outcome. Most importantly, I plan to experience the life of entrepreneurship where knowing the movement of the market serves a significant value to one’s company.
+Next, I intend to narrow my focus further to individual companies and their investors to better understand entrepreneurship and measure if certain investors have a significant effect on outcome. Most importantly, I plan to experience the life of entrepreneurship where knowing the movement of the market serves a significant value to one’s company.

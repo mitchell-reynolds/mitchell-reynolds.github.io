@@ -26,14 +26,14 @@ The population statistics from the 2002 census by the Ugandan Bureau of Statisti
 
 <img src="/assets/2015-reynolds-map.png" alt="UgandaMaps" width="1024" class="center"/>
 
-_The map on the left uses World Resources Institute data to show the number in poverty per kilometer squared.  The map on the right shows the sum of Official Development Assistance in US dollars from 1984 to 2010 per population.()
+_The map on the left uses World Resources Institute data to show the number in poverty per kilometer squared.  The map on the right shows the sum of Official Development Assistance in US dollars from 1984 to 2010 per population._
 
-Dreher et al.’s model, which was applied in this project, uses a logarithmic transformation for both district level ODA and total population.  Furthermore, a series of binary variables were applied for birth regions of Museveni and for other major political leaders.  Important leaders include the Vice President Edward Ssekandi of the Masaka District, the Prime Minister Ruhakana Rugand of the Kabale District, the Speaker for Parliament Rebecca A. Kadaga of the Kamuli district and the Minister for Security Mary K. Okurut of the Bushenyi district.  The First Deputy Prime Minister does not have reported district level origin.  The Second and Third Deputy Prime Minister’s are respectively retired and vacant thus were also unable to analyzed.  The capital district, Kampala, was included as a separate binary variable to analyze fund allocation.
+Dreher et al.’s model, which was applied in this project, uses a logarithmic transformation for both district level ODA and total population.  Furthermore, a series of binary variables were applied for birth regions of Museveni and for other major political leaders.  Important leaders include the Vice President Edward Ssekandi of the Masaka District, the Prime Minister Ruhakana Rugunda of the Kabale District, the Speaker for Parliament Rebecca A. Kadaga of the Kamuli district and the Minister for Security Mary K. Okurut of the Bushenyi district.  The First Deputy Prime Minister does not have reported district level origin.  The Second and Third Deputy Prime Ministers are respectively retired and vacant thus were also unable to be analyzed.  The capital district, Kampala, was included as a separate binary variable to analyze fund allocation.
 
 <img src="/assets/2015-reynolds-summary-stats.png" alt="SummaryStats" width="1024" class="center"/>
 
 # 4.	Results
-From the regression analysis in Table 2, one can reasonably conclude that log of population and the capital region have a positive effect for district level assistance; however, the regression yields a statistically significant result for the president’s home region receiving less of the ODA available.  Although the logarithmic transformation yields a lower R-squared, it shows proportional additional assistance for every 1% increase in population of a district correlates with a 1.003% in assistance. Whereas Dreher et al. concludes that Chinese aid is demand driven, Aid Data pulls from all donors thus creating a supply driven assistance.  Therefore, the supply of assistance depends on mutual interest with more weight on donor’s needs than recipients’ needs.  Using the log of disbursements model, the presidents birth region receives 2.1% less assistance than other districts in the country.  The ODA map has one red codified district because the population is proportionally low and overall project level assistance is in close proximity of the mean level of ODA disbursements.  Therefore, the Rakai district receives more ODA per capita but not in the absolute sense.
+From the regression analysis in Table 2, one can reasonably conclude that log of population and the capital region have a positive effect for district level assistance; however, the regression yields a statistically significant result for the president’s home region receiving less of the ODA available.  Although the logarithmic transformation yields a lower R-squared, it shows proportional additional assistance for every 1% increase in population of a district correlates with a 1.003% in assistance. Whereas Dreher et al. concludes that Chinese aid is demand driven, AidData pulls from all donors thus creating a supply driven assistance.  Therefore, the supply of assistance depends on mutual interest with more weight on donor’s needs than recipients’ needs.  Using the log of disbursements model, the president’s birth region receives 2.1% less assistance than other districts in the country.  The ODA map has one red codified district because the population is proportionally low and overall project level assistance is in close proximity of the mean level of ODA disbursements.  Therefore, the Rakai district receives more ODA per capita but not in the absolute sense.
 
 <img src="/assets/2015-reynolds-regression-results.png" alt="RegressionResults" width="1024" class="center"/>
 
@@ -52,7 +52,7 @@ While the research conducted here disproves Dreher et al.’s theory, that theor
 # References
 Barkan, Joel D. and Michael Chege. 1989. Decentralising the State: District Focus and the Politics of Reallocation in Kenya. Journal of Modern African Studies 27, 3: 431-453.
 
-Burgess, Robin, Remi Jedwab, Edward Miguel, Ameet Morjaria, and Gerard Padro i Miquel. 2011. Ethnic Favoritism. Working Paper. Accessed at https://www.dartmouth.edu/∼neudc2012/docs/paper 230.pdf.
+Burgess, Robin, Remi Jedwab, Edward Miguel, Ameet Morjaria, and Gerard Padro i Miquel. 2011. Ethnic Favoritism. Working Paper. Accessed at https://www.dartmouth.edu/∼neudc2012/docs/paper_230.pdf.
 
 Do, Quoc-Anh, Kieu-Trang Nguyen, and Anh N. Tran. 2013. One Mandarin Benefits the Whole Clan: Home-town Favoritism in an Authoritarian Regime. Paper presented at the 2014 Annual Congress of the European Economic Association in Toulouse. http://www.eea-esem.com/files/papers/EEA-ESEM/2014/2185/Mandarin%20Oct%2030%202013.pdf.
 
@@ -68,11 +68,11 @@ Horowitz, Leah, and Nethra Palaniswamy. 2010. In Pursuit of Votes: The Capture o
 
 Moser, Christine. 2008. Poverty Reduction, Patronage or Vote Buying? The Allocation of Public Goods and the 2001 Election in Madagascar. Economic Development and Cultural Change 57, 1: 137-162
 
-State Council of the People’s Republic of China. 2014. Full Text: China’s Foreign Aid. Accessed on 01 November 2014 at http://news.xinhuanet.com/english/china/2014-07/10/c 133474011.htm
+State Council of the People’s Republic of China. 2014. Full Text: China’s Foreign Aid. Accessed on 01 November 2014 at http://news.xinhuanet.com/english/china/2014-07/10/c_133474011.htm
 
 Strandow, Daniel, Michael Findley, Daniel Nielson, and Joshua Powell. 2011. The UCDP-AidData codebook on Geo-referencing Foreign Aid. Version 1.1. Uppsala Conflict Data Program. Uppsala, Sweden: Uppsala University.
 
-Transparency International. Annual Corruption Perception Index 2014. Uganda Bureau of Statistics. 2013. Statistical Abstract corrected from the 2002 census.
+Transparency International. Annual Corruption Perceptions Index 2014. Uganda Bureau of Statistics. 2013. Statistical Abstract corrected from the 2002 census.
 
 World Bank. 2014. World Development Indicators. Washington, D.C.
 

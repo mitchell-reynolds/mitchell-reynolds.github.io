@@ -11,7 +11,7 @@ I get asked this quite often and thought I’d finally put my story into writing
 
 Studying econometrics in university, I analyzed the variables for what predicts a person’s income where the largest factor was… parent’s income. Wait, what? Being born into poverty to 19 year old parents, I began unraveling my conceptions of the American Dream. Does this mean I’m also destined to the same struggle? Digging further, I found that only 14% of people like me graduated university.¹ Makes sense as I also worked full-time and didn’t really sleep. Also, I estimated approximately 5% of other Data Scientists are Economics Undergraduate like me.² These estimates lead me to believe about 1% of Data Scientists are similar in this way.
 
-I highlight these external factors because I think I’m _incredibly_ lucky in a multitude of ways. I’ve known about these base rates and have actively worked toward moving out those unfavorable base rates.
+I highlight these external factors because I think I’m _incredibly_ lucky in a multitude of ways. I’ve known about these base rates and have actively worked toward moving out of those unfavorable base rates.
 
 **This is the first lesson:** Understand your base rates. Given your background and specific challenges, what are the odds? Are they in your favor or against you? If the odds are against you, investigate in what ways you can improve your chances of success. Even if shown “improbable,” this doesn’t mean impossible.
 
@@ -48,6 +48,6 @@ Next, I’m going to write about my initial roller coaster ride of being a Data 
 ---
 _¹[The National Center for Education Statistics](https://nces.ed.gov/programs/digest/d14/tables/dt14_104.91.asp) found that of those born into the bottom quartile of socioeconomic status, only 14.2% receive a bachelor’s degree or higher._
 
-_²[Indeed Engineering](https://medium.com/indeed-engineering/where-do-data-scientists-come-from-fc526023ace) ends with “Although the field is predominantly populated by individuals with MAs and PhDs, there are still plenty of individuals with bachelor degrees (26%) in the role.” And from the graph 2nd graph, I estimated about 15% have a Business/Economics Degree. Since there is surely overlap, I increased the product of these percentages to 5%._
+_²[Indeed Engineering](https://medium.com/indeed-engineering/where-do-data-scientists-come-from-fc526023ace) ends with “Although the field is predominantly populated by individuals with MAs and PhDs, there are still plenty of individuals with bachelor degrees (26%) in the role.” And from the 2nd graph, I estimated about 15% have a Business/Economics Degree. Since there is surely overlap, I increased the product of these percentages to 5%._
 
 _³[According to the Bureau of Labor Statistics](https://www.bls.gov/OOH/computer-and-information-technology/computer-and-information-research-scientists.htm) (accessed October-2020), the Information (Data) Scientist market is projected to grow by 15% between 2019–2029. Depending on when you view this article, the BLS updates their projected growth as I remember 20% back in 2017._

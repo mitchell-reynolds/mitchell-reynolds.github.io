@@ -32,7 +32,7 @@ I'd assume there is a formalized way to condense information into a single, stan
 All in all, I'd be delighted to meet an information scientist or theorist who could help formalize my fuzzy intuitions here.
 
 # Relevancy for AI Safety 
-As we develop AGI systems, I believe it will be necessary for this AGI to explain it's advanced reasoning to us.
+As we develop AGI systems, I believe it will be necessary for this AGI to explain its advanced reasoning to us.
 If we stick with the definition of an AGI that's as smart as a committee of intelligent humans, it will need a way to summarize & relate its findings to us.
 I'm borrowing from the beginning stage of Paul Christiano's [Iterated Distillation and Amplification](https://www.lesswrong.com/posts/HqLxuZ4LhaFhmAHWk/iterated-distillation-and-amplification-1)
 where we're still interacting directly with the AGI. 

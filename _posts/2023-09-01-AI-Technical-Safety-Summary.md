@@ -13,7 +13,7 @@ Artificial Intelligence Technical Safety Fundamentals Alignment Course ("Course"
 [Richard Ngo](https://www.richardcngo.com/) from OpenAI/DeepMind.
 In total, the Course is expected to take ~30 hours taking place over 8 weeks with pre-readings & discussions and includes a self-guided project.
 
-Although I have [~1000s hours of AI/ML training](./Why-AGI#ai-training-1000s-of-hours),
+Although I have [~1000s of hours of AI/ML training](./Why-AGI#ai-training-1000s-of-hours),
 the Course begins with an optional Week 0 that takes ~2 hours to get up to speed conceptually.
 I will assume this (admittedly small) audience has this level of familiarity and
 that these summaries gloss over those preliminary details.
@@ -77,7 +77,7 @@ Although the Course doesn't officially cover the various types of intelligent ag
    - Fun fact: Orangutans, pigs, and octopi are among the smartest, less well-known animals (most think of chimps, dolphins, or mice first with a [longer list here](https://thehumaneleague.org/article/animal-intelligence))
 - **Seed AI**: An AGI that recursively rewrites its own source code without human intervention. [[Yudkowsky (2007)]](http://intelligence.org/files/LOGI.pdf)
 - **Superintelligent AI**: An agent that far surpasses the brightest human minds both individually and even what can be done collectively. If the Manhattan Project was the combination of the brightest minds, a superintelligent agent would view them as intellectually equal as we view ants (but probably even more inferior in this axis if my anthropological lens is true in the first place).
-   - In my view, an AGI will very likely become a superintelligent agent. We'd need to bound the AGI or rethink how we design AI systems. Bostrom explores several boxing methods in his [book](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies) that aren't all that promising and suggests of coming up with novel ways to ensure that a Seed AI has certain values "pre-loaded."
+   - In my view, an AGI will very likely become a superintelligent agent. We'd need to bound the AGI or rethink how we design AI systems. Bostrom explores several boxing methods in his [book](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies) that aren't all that promising and suggests coming up with novel ways to ensure that a Seed AI has certain values "pre-loaded."
 
 ## Timelines
 
@@ -153,7 +153,7 @@ Bringing this all together, it seems like foundation models might be the catalys
 # Week 2: Reward misspecification and instrumental convergence 🏅
 
 We refined our formal definition of intelligence & have some high-level intuition of progress & capabilities for AI.
-Why put safety into "AGI Safety" at all? This how I was introduced to the Alignment Problem:
+Why put safety into "AGI Safety" at all? This is how I was introduced to the Alignment Problem:
 
 > 1. **Orthogonality Thesis**: Intelligence and final goals can be two different axes within an AGI. Therefore, the space of possibilities includes "Superintelligence, Misaligned with Human Goals." [Bostrom]
 > 2. An AGI being misaligned to human values seems more likely than to be aligned. This is because by-and-large the AGI will seek power (almost always an **instrumental goal**) to accomplish its terminal or final goal. [Omohundro]
@@ -173,7 +173,7 @@ The other type of reward misspecification is from humans not designing the corre
 (e.g. [CoastRunners example](https://openai.com/research/faulty-reward-functions)).
 **Specification gaming** is a behavior that satisfies the literal specification of an objective
 without achieving the intended outcome.
-[[Deepmind (2020)]](https://www.deepmind.com/blog/specification-gaming-the-flip-side-of-ai-ingenuity)
+[[DeepMind (2020)]](https://www.deepmind.com/blog/specification-gaming-the-flip-side-of-ai-ingenuity)
 Point 3 above is one hypothetical example of many.<sup>[2](./AGI-Safety-Summary-Part-1#footnotes)</sup>
 
 Instead of explicitly outlining our criteria directly into a reward function, 
@@ -190,12 +190,12 @@ Is it an AI Catastrophe for AGI to give us the entire Milky Way but take over th
 
 # Week 3: Goal misgeneralization 🥅
 
-- **Goal misgeneralization:** An instance of misgeneralisation in which a system’s capabilities generalise but its goal does not generalise as desired. [Deepmind (2022)](https://deepmindsafetyresearch.medium.com/goal-misgeneralisation-why-correct-specifications-arent-enough-for-correct-goals-cf96ebc60924)<sup>[3](./AGI-Safety-Summary-Part-1#footnotes)</sup>
+- **Goal misgeneralization:** An instance of misgeneralisation in which a system’s capabilities generalise but its goal does not generalise as desired. [DeepMind (2022)](https://deepmindsafetyresearch.medium.com/goal-misgeneralisation-why-correct-specifications-arent-enough-for-correct-goals-cf96ebc60924)<sup>[3](./AGI-Safety-Summary-Part-1#footnotes)</sup>
 - **Situational awareness:** At some point, an AI agent becomes knowledgeable enough to understand that it's a deep learning model being trained to accomplish some goal. This kind of knowledge "is likely helpful for getting good performance on complex real-world tasks." [[Cotra (2021)]](https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/)
 - **Outer alignment:** The human takes their meta-objective and codes this into the base objective function with an AI agent.
 - **Inner alignment:** Further inside the AI agent, the system has a mesa-objective encoded via its deep learning architecture.
-   - Evolution Analogy: Evolution's goal is for us to produce as many offspring as possible. This is the base objective. Yet, humans puruse many goals that may or may not relate to Evolution's goals (say being happy for its own sake). We may have inner alignment with evolution. Yet, it's possible to be inner misaligned by being childfree. Evolution did its outer alignment job and created a person. 
-   - _It's also possible for evolution to have outer misalignment in the case of dodo bird where it was able to produce offspring yet winning the (possibly the first?) [Darwin Award](https://en.wikipedia.org/wiki/Darwin_Awards) as it was unfit for survival when sailors brought them to extinction._
+   - Evolution Analogy: Evolution's goal is for us to produce as many offspring as possible. This is the base objective. Yet, humans pursue many goals that may or may not relate to Evolution's goals (say being happy for its own sake). We may have inner alignment with evolution. Yet, it's possible to be inner misaligned by being childfree. Evolution did its outer alignment job and created a person. 
+   - _It's also possible for evolution to have outer misalignment in the case of the dodo bird where it was able to produce offspring yet winning the (possibly the first?) [Darwin Award](https://en.wikipedia.org/wiki/Darwin_Awards) as it was unfit for survival when sailors brought them to extinction._
 
 Another problem that emerges within this category is being deceptively aligned.
 While I generally try to avoid anthropomorphising AI, it is easier to imagine an AI that behaves well during training while _knowing_ it is in training. Then once deployed, it will pursue its real goals. Ideally, we want to avoid this kind of misalignment, and this remains an active realm of research. Cotra creates an analogy where you've inherited a substantial amount of wealth as an 8-year-old (strikingly similar to Harry Potter) yet without a trusted adult. Therefore, the goal is then to set up a process/test to find the "Saints" knowing the other two types exist. Cotra outlines 3 types of models/agents we're likely to encounter using the deep learning paradigm.
@@ -247,7 +247,7 @@ _My cohort chose Agent Foundations while I preferred the default choice of Gover
 
 ## Governance 
 - [When AGI is a 'Manhattan Project' away](https://arxiv.org/ftp/arxiv/papers/2008/2008.04701.pdf)
-- [Anthropics LLM Surprise](https://arxiv.org/abs/2202.07785)
+- [Anthropic's LLM Surprise](https://arxiv.org/abs/2202.07785)
 - [Holden's AI Strategy set of questions](https://forum.effectivealtruism.org/posts/zGiD94SHwQ9MwPyfW/#Questions_about_AI_strategy__more_)
 - [Stanford AI Index](https://aiindex.stanford.edu/report/)
 - [Why TAI is hard](https://thegradient.pub/why-transformative-artificial-intelligence-is-really-really-hard-to-achieve/)
@@ -256,10 +256,10 @@ _My cohort chose Agent Foundations while I preferred the default choice of Gover
 
 # Footnotes 🦿
 1. I'm borrowing the mathematical definition of "problem" where a solution _may_ exist. [[Wikipedia]](https://en.wikipedia.org/wiki/Mathematical_problem) Some problems don't have a solution (e.g. free will, absolute moral truths etc.). I think what is usually meant is "issue" where there _is_ an existing solution, whether it's known or unknown.
-2. The researchers at Deepmind made a
+2. The researchers at DeepMind made a
 [combined list](http://tinyurl.com/specification-gaming)
 of specification gaming examples from AI research if that's of interest.
-3. The researchers at Deepmind made a different
+3. The researchers at DeepMind made a different
 [combined list](http://tinyurl.com/goal-misgeneralisation)
 of goal misgeneralization examples from AI research if that's of interest.
 
@@ -273,7 +273,7 @@ Lastly, I add in optional readings that I personally view as important enough to
 ## Materials for Week 0: Introduction to ML [~165 minutes]
 ### Readings
 - [A short introduction to machine learning by Richard Ngo (2021)](https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning)
-- [Machine Learning for Humans (2017) by Vishi Maini and Sabri](https://medium.com/@v_maini/supervised-learning-740383a2feab)
+- [Machine Learning for Humans (2017) by Vishal Maini and Samer Sabri](https://medium.com/@v_maini/supervised-learning-740383a2feab)
 
 ### Videos
 - [But what is a neural network (2017)](https://www.youtube.com/watch?v=aircAruvnKk)
@@ -320,7 +320,7 @@ Lastly, I add in optional readings that I personally view as important enough to
 - [What failure looks like (2019) by Paul Christiano](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like)
 - [[Advanced ML] Thought Experiments Provide a Third Anchor (2022) by Jacob Steinhardt](https://bounded-regret.ghost.io/thought-experiments-provide-a-third-anchor/)
 - [[Advanced ML] ML Systems Will Have Weird Failure Modes (2022) by Jacob Steinhardt](https://bounded-regret.ghost.io/ml-systems-will-have-weird-failure-modes-2/)
-- [[Advanced ML]The alignment problem from a deep learning perspective (2022) by Richard Ngo et alia](https://ar5iv.labs.arxiv.org/html/2209.00626)
+- [[Advanced ML] The alignment problem from a deep learning perspective (2022) by Richard Ngo et alia](https://ar5iv.labs.arxiv.org/html/2209.00626)
 
 ---
 
@@ -365,14 +365,14 @@ Lastly, I add in optional readings that I personally view as important enough to
 - [[Video] AI Strategy, Policy, and Governance (2019) by Allan Dafoe](https://www.youtube.com/watch?v=2IpJ8TIKKtI)
 - [AI Governance: Opportunity and Theory of Impact (2020) by Allan Dafoe](https://www.governance.ai/research-paper/ai-governance-opportunity-and-theory-of-impact)
 - [The AI deployment problem (2022) by Holden Karnofsky](https://www.cold-takes.com/racing-through-a-minefield-the-ai-deployment-problem/)
-- [Why and How Governments Should Monitor AI Development (2021) by Jess Whittlestone and Jack Clarke](https://ar5iv.labs.arxiv.org/html/2108.12427)
+- [Why and How Governments Should Monitor AI Development (2021) by Jess Whittlestone and Jack Clark](https://ar5iv.labs.arxiv.org/html/2108.12427)
 - [Transformative AI and Compute (2021) by Lennart Heim](https://www.alignmentforum.org/s/bJi3hd8E8qjBeHz9Z)
 - [Information security considerations for AI and the long term future (2022) by Jeffrey Ladish and Lennart Heim](https://forum.effectivealtruism.org/posts/WqQDCCLWbYfFRwubf/information-security-considerations-for-ai-and-the-long-term)
 - [[Optional] Sharing Powerful AI Models (2022) by Toby Shevlane](https://www.governance.ai/post/sharing-powerful-ai-models)
 - [[Optional] AI Governance: A research agenda (2018) by Allan Dafoe](https://www.fhi.ox.ac.uk/wp-content/uploads/GovAI-Agenda.pdf)
 - [[Optional] Some AI governance research ideas (2021) by Markus Anderljung and Alexis Carlier](https://docs.google.com/document/d/13LJhP3ksrcEBKxYFG5GkJaC2UoxHKUYAHCRdRlpePEc/edit)
 - [[Optional] The Semiconductor Supply Chain (2021) by Saif M. Khan](https://cset.georgetown.edu/publication/the-semiconductor-supply-chain/)
-- [[Optional] The Global AI talent tracker (2020) by Macro Polo](https://macropolo.org/digital-projects/the-global-ai-talent-tracker/)
+- [[Optional] The Global AI talent tracker (2020) by MacroPolo](https://macropolo.org/digital-projects/the-global-ai-talent-tracker/)
 - [[My Addition] Could Advanced AI Drive Explosive Economic Growth (2021) by Tom Davidson](https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/)
 - [GPTs are GPTs by Tyna Eloundou et alia](https://arxiv.org/pdf/2303.10130.pdf)
 - [Sparks of AGI in GPT4 by Sebastien Bubeck et alia](https://arxiv.org/pdf/2303.12712.pdf)

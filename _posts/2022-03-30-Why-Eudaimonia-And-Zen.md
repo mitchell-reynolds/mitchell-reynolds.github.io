@@ -39,7 +39,7 @@ Given that I'm in the [Global Top 1%](https://howrichami.givingwhatwecan.org/how
 I have immense luck purely based on where I was born - the United States of America. 
 Granted, I was born into American Poverty to 19 year old parents,
 but this is still a much better situation than most people in the past & most people around the world. 
-Therefore, my goal is to be [the pareto best in the world](https://www.lesswrong.com/posts/XvN2QQpKTuEzgkZHY/being-the-pareto-best-in-the-world)
+Therefore, my goal is to be [the Pareto best in the world](https://www.lesswrong.com/posts/XvN2QQpKTuEzgkZHY/being-the-pareto-best-in-the-world)
 and improving the long run future.
 
 Finally, I don't [view myself as being that different from others](./Ego-Death).
